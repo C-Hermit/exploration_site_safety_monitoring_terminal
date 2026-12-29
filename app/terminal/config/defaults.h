@@ -1,0 +1,14 @@
+#ifndef TERMINAL_CONFIG_DEFAULTS_H
+#define TERMINAL_CONFIG_DEFAULTS_H
+
+/* 应用默认值，避免配置校验依赖 HAL/驱动头文件。 */
+#define TERMINAL_DEFAULT_FAN_DEVICE "/dev/dc_motor"
+#define TERMINAL_FIXED_KEY_DEVICE "/dev/input/event4"
+#define TERMINAL_FIXED_AT_DEVICE "/dev/ttyUSB2"
+#define TERMINAL_FIXED_GPS_DEVICE "/dev/ttyUSB1"
+#define TERMINAL_DEFAULT_FAN_RATE 200
+#define TERMINAL_DEFAULT_BEEP_HZ 4000
+#define TERMINAL_MIN_BEEP_HZ 100
+#define TERMINAL_MAX_BEEP_HZ 4000
+
+#endif

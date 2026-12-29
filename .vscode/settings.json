@@ -1,0 +1,21 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/app/terminal"
+    ],
+    "files.exclude": {
+        ".backup": true,
+        "build/*/obj": true,
+        "build/*/kmod": true,
+        "drv/**/.tmp_versions": true,
+        "drv/**/.*.cmd": true,
+        "drv/**/*.o": true,
+        "drv/**/*.mod.c": true,
+        "drv/**/Module.symvers": true,
+        "drv/**/modules.order": true
+    },
+    "search.exclude": {
+        ".backup": true,
+        "build": true
+    }
+}
